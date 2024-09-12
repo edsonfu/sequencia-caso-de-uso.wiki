@@ -718,10 +718,9 @@ Pontos de Extensão |  
 
 </html>
 
-```mermaid
-graph TD;
-    Vendedor-->produto;
-    A-->C;
-    B-->D;
-    C-->D;
-```Regras de Negócio Casos 
+graph LR;
+    ator(Usuário) -->|Interage| sistema(Sistema);
+    sistema -->|Realiza| caso1[Login];
+    sistema -->|Realiza| caso2[Gerenciar Produto];
+    sistema -->|Realiza| caso3[Realizar Pagamento];
+    ator2(Administrador) -->|Interage| sistema;
