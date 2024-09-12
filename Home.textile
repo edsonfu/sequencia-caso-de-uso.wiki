@@ -1,5 +1,4 @@
 
-
 Identificador	UC002
 Nome	
 Atores	
@@ -10,4 +9,37 @@ Pré-condições
 Pós-condição	
 Pontos de Inclusão	
 Pontos de Extensão	
+
+Fluxo Principal:
+
+Fluxo Principal
+Ações do Ator	Ações do Sistema
+1.	O <ATOR>.....	2.	Sistema .....
+3.		4.	
+	
+	
+	
+	
+14.		15.	
+	
+	16.	
+17.		
+
+Fluxos alternativos: 
+Fluxo Alternativo – Passo 4 - condição
+Ações do Ator	Ações do Sistema
+4. No Passo 4 ....	5. 
+
+
+Fluxos de exceção
+Fluxo de Exceção: Passo 2 (exemplo)
+Ações do Ator	Ações do Sistema
+2.		3.	
+
+Regras de Negócio Casos de Uso
+Número	Regra de Negócio
+RN1	
+RN2	
+RN3	
+
 
