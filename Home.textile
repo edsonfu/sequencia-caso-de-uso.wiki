@@ -1,0 +1,26 @@
+
+Identificador | UC002
+-- | --
+Nome |  
+Atores |  
+Sumário |  
+Complexidade |  
+Regras de Negócio |  
+Pré-condições |  
+Pós-condição |  
+Pontos de Inclusão |  
+Pontos de Extensão |  
+
+
+
+<!--EndFragment-->
+</body>
+
+</html>
+Marmaid
+graph LR;
+    ator(Usuário) -->|Interage| sistema(Sistema);
+    sistema -->|Realiza| caso1[Login];
+    sistema -->|Realiza| caso2[Gerenciar Produto];
+    sistema -->|Realiza| caso3[Realizar Pagamento];
+    ator2(Administrador) -->|Interage| sistema;
