@@ -1,1 +1,1 @@
-![Sequence Diagram  for Banking System](https://github.com/user-attachments/assets/6f5860b1-2489-4e55-a2c7-7ff9cbff0f06)
+![Captura de Tela (33)](https://github.com/user-attachments/assets/35b007e1-ba24-4044-b584-eea57872c0a9)
